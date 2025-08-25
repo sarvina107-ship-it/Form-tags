@@ -1,0 +1,38 @@
+h1{
+    background-color: rgb(196, 176, 151);
+    width: 1000px;
+    text-align: center;
+    margin: auto;
+}
+form{
+    width: 890px;
+    height: 710px;
+    padding: 5px 60px;
+    background-color: black;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+input{
+    outline: none;
+    width: 400px;
+    height: 40px;
+    border-radius: 20px;
+    padding: 0px px;
+}
+h2{
+    color: yellow;
+}
+.log{
+    outline: none;
+    width: 400px;
+    height: 20px;
+    border-radius: 20px;
+    padding: 0px px;
+}
+.Jonatish{
+    color: white;
+    background-color: green;
+    height: 30px;
+    width: 350px;
+    border-radius: 20px;
+}
